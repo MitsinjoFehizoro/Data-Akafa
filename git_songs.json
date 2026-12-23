@@ -1,44 +1,361 @@
 [
 	{
-		"title": "Mahereza rahalahy",
+		"title": "Miverena ianao",
 		"lyrics": [
-			{
-				"key": "ref",
-				"value": [
-					"Mahereza rahalahy aza kivy fa",
-					"Ny Tomponao hiady ho anao",
-					"Mitsangana vitao ireo asanao",
-					"Jesoa tsy mba mandao!"
-				]
-			},
 			{
 				"key": "1.",
 				"value": [
-					"Maro ireo olana manjo",
-					"Ka mila andreraka ny fonao",
-					"Dia tsarovy f'efa misy any ho any",
-					"Ilay Jesoa ! Izay tsy miova",
-					"Ho famonjena anao"
+					"Fa ho anao io, ho anao io no nahaterahan’ny Mesia",
+					"(Ho anao ho anao ho anao ny Mesia)",
+					"Dia Jesoa zanaky ny avo ho famonjena ho antsika ety",
+					"(Jesoa Jesoa famonjena ny ety)",
+					"Angamba tsy kisendrasendra izao maha eto anao izao",
+					"(Izao, izao maha eo amin’izao)",
+					"Fa fitiavan’Izy Tompo miala nenina ny aminao",
+					"(Fitiavany fitiavany anao)"
+				]
+			},
+			{
+				"key": "ref",
+				"value": [
+					"Koa araraoty fotoana izao sao ho izao no antso natao ho anao",
+					"Hiverenanao hampiara-dalana amin’ny Ray Tsitoha",
+					"Fa izy Tompo handray anao hanome famonjena ho anao",
+					"Ny lasanao hosoloiny fiainam-baovao",
+					"Koa araraoty fotoana izao sao ho izao no antso natao ho anao",
+					"Hiverenanao hampiara-dalana amin’ny Ray Tsitoha",
+					"Fa izy Tompo handray anao hanome famonjena ho anao",
+					"Miandry hatrany Izy Tompo miverena ianao"
 				]
 			},
 			{
 				"key": "2.",
 				"value": [
-					"Mila ho kivy va ianao",
-					"Ka tsy mba mahita fifaliana",
-					"Very toky tsy mba manan-kantenaina intsony",
-					"Jesoa ilay tsy miova",
-					"Ho famonjena anao"
+					"Izao anio izao Izy Tompo maniry ho ampiantranoinao",
+					"(Izao izao hiantrano aminao)",
+					"Fa ho teraka ao amponao ‘lay famonjena natao ho anao",
+					"(Ho ao amponao famonjena anao izao)",
+					"Ho fifaliana sy haravoana no iarahana amin’ny Tompo",
+					"(Faly ravo miaraka Tomponao)",
+					"‘Lay mpanjakan’ny mpanjaka Jesoa no Tompo Izy no Mesia",
+					"(Jesoa jesoa jesoa no ‘lay Mesia)"
+				]
+			}
+		],
+		"isPartition": true,
+		"author": "A/C : RAKOTOARIVELO Samson",
+		"type": [
+			5
+		]
+	},
+	{
+		"title": "Asandrato",
+		"lyrics": [
+			{
+				"key": "break",
+				"value": [
+					"Asandrato ny hira fiderana e!",
+					"Asandrato anakoako maneran-tany",
+					"Venteso ny haleloiah, hosana e!",
+					"Mba ho re fa androm-pamonjena antsika androany"
+				]
+			},
+			{
+				"key": "break",
+				"value": [
+					"Andro iray ‘zay manan-danja tokoa",
+					"Itsenana ilay Mesia teraka anio any",
+					"‘Reo mpaminany efa nilaza mialoha",
+					"Nilaza fa androm-pamonjena antsika androany"
+				]
+			},
+			{
+				"key": "break",
+				"value": [
+					"Vaovao mahafaly re izao koa mifalia",
+					"Fa androm-pamonjena antsika izao",
+					"Koa miravoa sy mihobia mihobia e!",
+					"Fa Mesia no teraka ho antsika ety",
+					"Fa mpanjakan’ny mpanjaka Izy",
+					"No tompon’ny tompo Andriamanitra mahery",
+					"Haleloiah sy hosana"
+				]
+			},
+			{
+				"key": "break",
+				"value": [
+					"Hobio sy ankalazao, deraoderao e!",
+					"Derao ‘lay Mesia mpamonjy ny ety",
+					"Izao andro izao fifaliana ho antsika tokoa",
+					"Ho voninahitry ny Ray Tsitoha"
+				]
+			},
+			{
+				"key": "break",
+				"value": [
+					"Koa mihira, midera anakoako",
+					"Derao ‘lay Mesia mpamonjy ny ety",
+					"Fa mendrika Azy loatra ny hira fiderana e!",
+					"Koa redony ny haleloiah sy hosana e!"
+				]
+			}
+		],
+		"isPartition": true,
+		"author": "A/C : RAKOTOARIVELO Samson",
+		"type": [
+			5
+		]
+	},
+	{
+		"title": "Sitrako ry Tompo",
+		"lyrics": [
+			{
+				"key": "1.",
+				"value": [
+					"Fa fitiavanao Jesoa malala oh!",
+					"No antony ahavelomanay izao",
+					"Fa ny fahasoavana avy Aminao",
+					"(Fa ny fahasoavanao)",
+					"No mbola mahatoy izao anay hatram’izao",
+					"(mahatoy izao anay)"
+				]
+			},
+			{
+				"key": "break",
+				"value": [
+					"Isanandro omenao hatrany",
+					"‘Zay rehetra sahaza ho anay",
+					"Fantatrao tokoa ‘zay rehetra mahasoa",
+					"(Fantatrao ‘zay mahasoa)",
+					"Ny fiainanay f’izahay no tsy mety afa-po",
+					"(Tsy mba mety ho afa-po)"
+				]
+			},
+			{
+				"key": "break",
+				"value": [
+					"Ampianaro izahay hahalala",
+					"Ka hahay anisa ny andronay",
+					"Tsy izay andro lasa",
+					"Fa ny andro sisa",
+					"Ho araky ny sitraponao"
+				]
+			},
+			{
+				"key": "ref",
+				"value": [
+					"Sitrako ry Tompo ny fitantananao",
+					"Ka satriko eny foana e!",
+					"Hitoetra anilanao",
+					"Ny amiko rehetra na mandeha na mitoetra",
+					"Efa natokako Anao"
+				]
+			},
+			{
+				"key": "2.",
+				"value": [
+					"Aza avela hanamarin-tena",
+					"Hanadino ny fisianao",
+					"Raha sendra ny hafaliana sesehena",
+					"(indraindray izahay)",
+					"Fahoriana sy olana vao mahatsiaro Anao",
+					"(mila tsy hatsiaro Anao)"
+				]
+			},
+			{
+				"key": "break",
+				"value": [
+					"Tsinotsinona anie izahay",
+					"Raha misaraka Aminao Ray",
+					"Fa Hianao irery no toky sy hery",
+					"(Hianao tokinay)",
+					"Ka na inona atao hiankina Aminao",
+					"(Dia hiankina Aminao)"
+				]
+			},
+			{
+				"key": "break",
+				"value": [
+					"Ampianaro izahay hahalala",
+					"Ka hahay anisa ny andronay",
+					"Tsy izay andro lasa",
+					"Fa ny andro sisa",
+					"Ho araky ny sitraponao"
+				]
+			}
+		],
+		"isPartition": true,
+		"author": "A/C : RAKOTOARIVELO Samson",
+		"type": [
+			0,
+			3
+		]
+	},
+	{
+		"title": "Fa mahery aho Jesoa",
+		"lyrics": [
+			{
+				"key": "1.",
+				"value": [
+					"Na dia maro aza ny fakam-panahy mitady hampimalo ahy",
+					"Raha eo Aminao aho Jesoa tsy manahy",
+					"Ny toky nomenao ho ahy isanandro izao",
+					"Ny hoe aza matahotra Izaho momba anao",
+					"Fa na mandeha na mitoetra eo foana Hianao",
+					"Fitiavanao ahy Jesoa tsy mandao",
+					"Ka na inona ady sy sedra manjo",
+					"Nanampy ahy teo foana Hianao Ray Tsitoha"
+				]
+			},
+			{
+				"key": "ref",
+				"value": [
+					"Fa mahery aho Jesoa fa miaraka Aminao",
+					"Ny Fitiavanao mampahery ahy",
+					"Fa mandresy aho mandresy miaraka Aminao",
+					"Averiko indray Jesoa mandresy aho"
+				]
+			},
+			{
+				"key": "2.",
+				"value": [
+					"Fa ny hira ihany no fiadiana tsara ho entiko miady",
+					"Hanampy ny vavaka n’inona atao",
+					"Matoky aho Jesoa fa hahita fandresena sahady",
+					"Tsy hatahotra intsony aho fa manana Anao",
+					"Raha sendra olana mahakivy fo",
+					"Ndraindray ny hira no afaka hampahery ahy",
+					"Na tojo fifaliana ihany koa",
+					"Hihira aho hisaotra Anao Ray Tsitoha"
+				]
+			},
+			{
+				"key": "bis",
+				"value": [
+					"Misaotra Anao Jesoa",
+					"Misaotra Ray Tsitoha",
+					"Isaorako ihany koa",
+					"Fanahy masina o!",
+					"Fa nampahery Hianao sy nampandresy ahy",
+					"Ny dera ho Anao mandrakizay"
+				]
+			},
+			{
+				"key": "break",
+				"value": [
+					"Misaotra Anao Jesoa",
+					"Misaotra Ray Tsitoha",
+					"Isaorako ihany koa",
+					"Fanahy masina o!",
+					"Ny dera sy ny laza voninahitra",
+					"Asantratro ho Anao mandrakizay"
+				]
+			}
+		],
+		"isPartition": true,
+		"author": "A/C : RAKOTOARIVELO Samson",
+		"type": [
+			7
+		]
+	},
+	{
+		"title": "Aminao",
+		"lyrics": [
+			{
+				"key": "break",
+				"value": [
+					"Ndre mafy gne fitsapa, mafy mamono fanahy",
+					"Tsy hiala, tsy hiala fa Aminao aho Jesosy e! Mazava",
+					"Da sagnatria, sagnatria, sagnatria ny hamadika Anao"
+				]
+			},
+			{
+				"key": "break",
+				"value": [
+					"Ndre loza marobe, rofy aretim-be",
+					"Tsy hiala, tsy hiala fa Aminao aho Jesosy e! Mazava",
+					"Da sagnatria, sagnatria, sagnatria ny hamadika Anao"
+				]
+			},
+			{
+				"key": "break",
+				"value": [
+					"Maharary fa tsy magnahy",
+					"Mangirifify iaretako avao",
+					"Gne foko atokako Anao",
+					"Aminao aho Jesosy Aminao",
+					"Ndre maty ndre velo Jesosy",
+					"Aminao aho avao",
+					"Aminao aho Jesosy Aminao",
+					"Tsy hivadibadika mandrakizay Aminao"
+				]
+			}
+		],
+		"isPartition": true,
+		"author": "VLM Ambolokandrina",
+		"type": [
+			7
+		]
+	},
+	{
+		"title": "Hiantoraka amin’Iza",
+		"lyrics": [
+			{
+				"key": "ref",
+				"value": [
+					"Hiantoraka amin’Iza sa ho aiza ianao",
+					"Sendra olana ady mafy ny fiainanao",
+					"Ao ireo namana mahatoky sy ireo havana tsy mahafoy",
+					"Fa ny mahereza hatrany ihany no nomeny anao",
+					"Na ny vola na ny harena tsy azo hianteherana",
+					"Eto an-tany ihany ireny no aloka miserana",
+					"Toky azo antoka Andriamanitra",
+					"Hanome vahaolana ho anao maharitra"
+				]
+			},
+			{
+				"key": "1.",
+				"value": [
+					"Miazakazaka ho aiza ‘zao fiainan-tsika ‘zao e",
+					"Miazakazaka tsy tana asa izay ho fiafarana",
+					"Kanefa aoka ho fantatrao fa isika toy izao",
+					"Ny fahasoavan’Andriamanitra eo aminao izao"
+				]
+			},
+			{
+				"key": "break",
+				"value": [
+					"Ny ora, ny andro, ny fotoana dia nomeny avokoa e",
+					"Ho antsika maimaimpoana ikatsahana ‘zay mahasoa",
+					"Ka na ho inona manjoa dia misaora hatrany aloha",
+					"Fa fitiavan’Andriamanitra anao tokoa tokoa"
+				]
+			},
+			{
+				"key": "2.",
+				"value": [
+					"Tsy ilaozam-pisedrana izao fianana izao e",
+					"Fa lalovana avokoa na ny ratsy na ny soa",
+					"Kanefa aoka ho fantatrao fa isika anie no toy izao",
+					"Ny fahasoavan’Andriamanitra eo aminao"
+				]
+			},
+			{
+				"key": "break",
+				"value": [
+					"Toa tsy tsapatsika anefa fa misy antony avokoa",
+					"Izay miseho sy izay miantefa dia fanefen’i Ray Tsitoha",
+					"Ka na ho inona manjo dia misaora hatrany aloha",
+					"Fa fitivan’Andriamanitra anao tokoa tokoa"
 				]
 			},
 			{
 				"key": "3.",
 				"value": [
-					"Tsy vahaolana tokoa",
-					"Ny miverin-dalana amin'finoana",
-					"Ka aza mierika na miovaova intsony izao fa…",
-					"Jesoa ilay tsy miova",
-					"Ho famonjena anao"
+					"Marobe ‘reo fiantsona amiko sy aminao",
+					"Mba hanao ‘zay asa tsara ho an’izao tontolo izao",
+					"Fa ho tonga ny antso iray hoe “modia amizay”",
+					"Mahatoky ve ianao tamin’izay rehetra natao"
 				]
 			}
 		],
